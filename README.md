@@ -23,9 +23,10 @@ PostgreSQL · MySQL · SQLite · Prisma · Git · GitHub · Jira
 
 | Project | Description | Technologies |
 |---|---|---|
-| [SkillProof](https://github.com/AbdullahBe11/techtalks-skillproof) | A team project focused on developer profiles, rubric-based evaluation, and recruiter workflows. | Next.js, TypeScript, PostgreSQL, Prisma |
+| [QR Menu SaaS](https://github.com/Abdallah-Khoder/qr-menu-saas) | A work-in-progress multi-restaurant digital menu platform with restaurant accounts, customizable menus, public menu links, and QR codes. | Next.js, TypeScript, PostgreSQL, Prisma |
+| [SkillProof](https://github.com/AbdullahBe11/techtalks-skillproof) · [Live App](https://techtalks-skillproof.vercel.app) | A team project that helps candidates showcase projects with evidence, enables named verifiers to review them, and helps recruiters discover verified candidates. My focus was backend engineering. | Next.js, TypeScript, PostgreSQL, Prisma |
 | [E-commerce Store](https://github.com/Abdallah-Khoder/CodeAlpha_E-commerceStore) | A full-stack e-commerce application built as a solo project. | React, Django, Django REST Framework, SQLite |
-| [My Portfolio](https://github.com/Abdallah-Khoder/MyPortfolio) | My personal portfolio website. | React, Next.js, TypeScript |
+| [My Portfolio](https://github.com/Abdallah-Khoder/MyPortfolio) | My personal portfolio website. | Next.js, TypeScript |
 
 ---
 
